@@ -1,63 +1,79 @@
-# Mechanical Engineering Portfolio — CAD & FEA
+# Vytis Grigaliunas Nicolas | Mechanical Engineer
 
-**Vytis Grigaliunas Nicolas** | Mechanical Engineer  
-This repository showcases a selection of my mechanical design, 3D parametric modeling, technical drafting, and Finite Element Analysis (FEA) projects.
+CAD, FEA and CAM projects. 📄 **[Full portfolio (PDF)](./Vytis_Grigaliunas_Portfolio_CAD_FEA.pdf)**
 
-📄 **[View / Download Full Portfolio (PDF)](./Vytis_Grigaliunas_Portfolio_CAD_FEA.pdf)**
+**Contact:** [vytisgnicolas@gmail.com](mailto:vytisgnicolas@gmail.com) | [LinkedIn](https://www.linkedin.com/in/vytis-grigaliunas-nicolas)
 
----
-
-## Projects Overview
-
-| # | Project | Software | Discipline |
+| # | Project | Tools | What it shows |
 | :--- | :--- | :--- | :--- |
-| **01** | **Shrouded Wind Turbine & Wind Lens Diffuser** | SolidWorks | 3D Parametric CAD & Assembly |
-| **02** | **BAJA Engine Support Plate** | SolidWorks | Structural Component Drafting |
-| **03** | **Bridge Structural Optimization & Stress Analysis** | Abaqus FEA | Von Mises Stress Optimization |
-| **04** | **Tubular Spaceframe Chassis FEA Study** | Abaqus FEA | Stress & Deflection Evaluation |
-| **05** | **Soap Dispenser Pump Mechanism** | Solid Edge | 3D CAD Modeling & BOM Drafting |
-| **06** | **CNC Milling CAM Simulation (2 Parts)** | Autodesk Fusion | CAM Toolpaths & Machining Simulation |
+| **01** | [Wind Turbine with Wind Lens Diffuser](#01-wind-turbine-with-wind-lens-diffuser) | SolidWorks, Arduino | Design, 3D printing, wind tunnel testing |
+| **02** | [Tubular Spaceframe Chassis](#02-tubular-spaceframe-chassis) | Abaqus | Finite element analysis |
+| **03** | [CNC Milling of Two Parts](#03-cnc-milling-of-two-parts) | Autodesk Fusion | CAM programming and simulation |
+| **04** | [Bridge Design Iterations](#04-bridge-design-iterations) | Abaqus | Finite element analysis |
+| **05** | [BAJA Engine Support Plate](#05-baja-engine-support-plate) | SolidWorks | Part design and drawing |
+| **06** | [Soap Dispenser Pump](#06-soap-dispenser-pump) | Solid Edge | Assembly and parts list |
 
 ---
 
-## Project Details
+## 01. Wind Turbine with Wind Lens Diffuser
+*Bachelor thesis, Universidad Carlos III de Madrid, 2026*
 
-### 01. Shrouded Wind Turbine & Wind Lens Diffuser Design (`SolidWorks`)
-Parametric modeling, technical drafting, and full assembly of a wind turbine equipped with a wind lens diffuser. Includes detailed component drawings for the diffuser ring, DC motor housing, support tower, and dual rotor designs featuring aerodynamic airfoil transitions (DU 91-W2-250 to SG6043 and NACA 4412).
-🧊 **[Browse Some Interactive 3D Models (STL Folder)](./STL%20files)**
+**Result: 33% more electrical power on average with the diffuser** (15 Ω load, wind speeds from 6 to 14 m/s).
 
-### 02. BAJA Engine Support Plate Design (`SolidWorks`)
-Manufacturing-ready 2D technical drawing of a steel structural engine mounting plate for a BAJA vehicle (UC3M / RAST). Includes complete dimensioning, mounting hole patterns, material specifications, and linear/angular tolerances.
+| Final test in the wind tunnel | Assembly |
+| :---: | :---: |
+| ![Turbine in the wind tunnel](./01-wind-turbine/wind-tunnel-test.jpg) | ![Assembly animation](./01-wind-turbine/assembly-animation.gif) |
 
-### 03. Bridge Structural Optimization & Stress Analysis (`Abaqus FEA`)
-Iterative geometric design and structural optimization of bridge truss configurations. Evaluates Von Mises stress distributions across multiple iterations to maximize structural efficiency and stress-to-weight ratio.
+- **Goal:** measure how much extra power a brimmed diffuser gives a small wind turbine.
+- **What I did:** designed all parts in SolidWorks, 3D printed them in PLA, built the Arduino measuring circuit and ran the wind tunnel tests.
+- **Problems solved:** stiffer blades after the first rotors vibrated, a screwed sleeve after printed pins sheared, and a second floor anchor to stop the turbine turning.
 
-### 04. Tubular Spaceframe Chassis FEA Study (`Abaqus FEA`)
-Finite element structural evaluation of a tubular spaceframe chassis under point load and fixed support boundary conditions. Analyzes Von Mises stress concentrations, total displacement magnitude, and Z-axis deflection.
+<img src="./01-wind-turbine/results.png" alt="Electrical power with and without the diffuser at five wind speeds" width="520">
 
-### 05. Soap Dispenser Pump Mechanism & Assembly (`Solid Edge`)
-Detailed 3D mechanical modeling, sectional assembly views, and Bill of Materials (BOM) drafting for a fluid soap dispenser pump mechanism.
+At 12 m/s the two measured loads differed, which understates the gain.
 
-### 06. CNC Milling CAM Simulation (`Autodesk Fusion`)
-CAM programming of two milled parts, a cell phone plate and its stand: stock and setup definition, 2.5-axis and 3-axis toolpaths, and machining simulation. Completed as part of Autodesk's Fusion CAM training (certificate issued November 2026), using the CAD models supplied with the course.
+**[Drawings with GD&T](./01-wind-turbine/drawings)** | **[3D models](./01-wind-turbine/models)**
 
-Click a preview to play the full video (about 1 minute each).
+## 02. Tubular Spaceframe Chassis
+*Team project, Abaqus*
+
+Stress and displacement of a tubular car chassis under a point load.
+
+| Von Mises stress | Total displacement |
+| :---: | :---: |
+| ![Von Mises stress](./02-chassis-fea/von-mises-stress.jpg) | ![Total displacement](./02-chassis-fea/displacement.jpg) |
+
+## 03. CNC Milling of Two Parts
+*Autodesk Fusion CAM training, certificate issued November 2026*
+
+Stock and setup definition, 2.5-axis and 3-axis toolpaths, and machining simulation. The CAD models were supplied with the course. Click a preview to play the full video.
 
 | Cell Phone Plate | Cell Phone Stand |
 | :---: | :---: |
-| [![Cell phone plate CAM simulation](./CAM/cell-phone-plate-preview.gif)](https://cdn.jsdelivr.net/gh/VytisGrigaliunas/CAD-Portfolio@main/CAM/cell-phone-plate-cam.mp4) | [![Cell phone stand CAM simulation](./CAM/cell-phone-stand-preview.gif)](https://cdn.jsdelivr.net/gh/VytisGrigaliunas/CAD-Portfolio@main/CAM/cell-phone-stand-cam.mp4) |
-| Facing, pocketing, drilling, M5 tapping, outer contour with holding tabs, edge chamfering | Roughing, flat finishing, 3D surface finishing, outer contour with holding tabs |
+| [![Cell phone plate CAM simulation](./03-cnc-milling/cell-phone-plate-preview.gif)](https://cdn.jsdelivr.net/gh/VytisGrigaliunas/CAD-Portfolio@main/03-cnc-milling/cell-phone-plate-cam.mp4) | [![Cell phone stand CAM simulation](./03-cnc-milling/cell-phone-stand-preview.gif)](https://cdn.jsdelivr.net/gh/VytisGrigaliunas/CAD-Portfolio@main/03-cnc-milling/cell-phone-stand-cam.mp4) |
+| Facing, pocketing, drilling, M5 tapping, outer contour with tabs, chamfering | Roughing, flat finishing, 3D surface finishing, outer contour with tabs |
 
----
+**[Drawings](./03-cnc-milling/drawings)** | **[3D models](./03-cnc-milling/models)**
 
-## Core Tools & Skills
-* **CAD Software:** SolidWorks, Solid Edge
-* **Simulation & FEA:** Abaqus FEA (Static Structural, Von Mises Stress, Displacement & Deflection)
-* **CAM:** Autodesk Fusion (2D & 3D Milling Toolpaths, Machining Simulation)
-* **Engineering Documentation:** Technical 2D Drafting, GD&T / Tolerancing, Assembly & BOM Generation
+## 04. Bridge Design Iterations
+*Team project, Abaqus*
 
----
+Six bridge shapes compared by Von Mises stress. [See all six](./04-bridge-fea).
 
-## Contact
-* **LinkedIn:** www.linkedin.com/in/vytis-grigaliunas-nicolas
-* **Email:** vytisgnicolas@gmail.com
+| Iteration 3 | Iteration 6 |
+| :---: | :---: |
+| ![Bridge iteration 3](./04-bridge-fea/iteration-3.jpg) | ![Bridge iteration 6](./04-bridge-fea/iteration-6.jpg) |
+
+## 05. BAJA Engine Support Plate
+*UC3M student racing team (RAST), SolidWorks*
+
+Steel plate, 245 x 160 x 3 mm, designed to mount the engine in the BAJA vehicle.
+
+<img src="./05-baja-plate/engine-support-plate.png" alt="Drawing of the engine support plate" width="420">
+
+## 06. Soap Dispenser Pump
+*Team project, Solid Edge*
+
+I designed the housing and the cover, the main hub and lid that hold the pump together.
+
+<img src="./06-soap-dispenser/assembly-section.png" alt="Section view and parts list of the pump" width="600">
