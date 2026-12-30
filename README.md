@@ -7,11 +7,11 @@ CAD, FEA and CAM projects. 📄 **[Full portfolio (PDF)](./Vytis_Grigaliunas_Por
 | # | Project | Tools | What it shows |
 | :--- | :--- | :--- | :--- |
 | **01** | [Wind Turbine with Wind Lens Diffuser](#01-wind-turbine-with-wind-lens-diffuser) | SolidWorks, Arduino | Design, 3D printing, wind tunnel testing |
-| **02** | [Tubular Spaceframe Chassis](#02-tubular-spaceframe-chassis) | Abaqus | Finite element analysis |
+| **02** | [Tubular Spaceframe Chassis](#02-tubular-spaceframe-chassis) | Abaqus | Analysis, construction and weight control |
 | **03** | [CNC Milling of Two Parts](#03-cnc-milling-of-two-parts) | Autodesk Fusion | CAM programming and simulation |
 | **04** | [Bridge Design Iterations](#04-bridge-design-iterations) | Abaqus | Finite element analysis |
 | **05** | [BAJA Engine Support Plate](#05-baja-engine-support-plate) | SolidWorks | Part design and drawing |
-| **06** | [Soap Dispenser Pump](#06-soap-dispenser-pump) | Solid Edge | Assembly and parts list |
+| **06** | [Soap Dispenser Pump](#06-soap-dispenser-pump) | Solid Edge | Reverse engineering and drawings |
 
 ---
 
@@ -35,13 +35,19 @@ At 12 m/s the two measured loads differed, which understates the gain.
 **[Drawings with GD&T](./01-wind-turbine/drawings)** | **[3D models](./01-wind-turbine/models)**
 
 ## 02. Tubular Spaceframe Chassis
-*Team project, Abaqus*
+*Vehicle Theory team project (group of three), 2025. Abaqus, balsa wood scale model*
 
-Stress and displacement of a tubular car chassis under a point load.
+**Result: 287 g chassis, under the 300 g limit, with a simulated torsional stiffness of 114 N·m/°.**
 
-| Von Mises stress | Total displacement |
+| Finished chassis | Von Mises stress (MPa) |
 | :---: | :---: |
-| ![Von Mises stress](./02-chassis-fea/von-mises-stress.jpg) | ![Total displacement](./02-chassis-fea/displacement.jpg) |
+| ![Finished balsa chassis](./02-chassis-fea/finished-chassis.jpg) | ![Von Mises stress](./02-chassis-fea/von-mises-stress.jpg) |
+
+- **Goal:** a chassis as stiff as possible in torsion, between 200 and 300 g, with a 500 mm wheelbase and a 300 mm track.
+- **What we did:** compared several frame designs in Abaqus, fixing three wheel points and loading the fourth with 10 N, then built the final one from balsa bars.
+- **Problem solved:** the first build weighed 310 g, so we removed the less critical bars and sanded the joints.
+
+The simulated maximum was 0.145 mm of displacement and 0.24 MPa of Von Mises stress. The built chassis was changed during assembly, so its stiffness may differ. [All images](./02-chassis-fea).
 
 ## 03. CNC Milling of Two Parts
 *Autodesk Fusion CAM training, certificate issued November 2026*
@@ -72,8 +78,12 @@ Steel plate, 245 x 160 x 3 mm, designed to mount the engine in the BAJA vehicle.
 <img src="./05-baja-plate/engine-support-plate.png" alt="Drawing of the engine support plate" width="420">
 
 ## 06. Soap Dispenser Pump
-*Team project, Solid Edge*
+*Technical drawing team project (group of three), 2021-2022. Solid Edge*
 
-I designed the housing and the cover, the main hub and lid that hold the pump together.
+Reverse engineering of a real soap pump: we took it apart, measured its nine parts with a vernier caliper and rebuilt it in CAD. I modelled the housing and its cover.
 
-<img src="./06-soap-dispenser/assembly-section.png" alt="Section view and parts list of the pump" width="600">
+| Assembly | Exploded view |
+| :---: | :---: |
+| <img src="./06-soap-dispenser/assembly.jpg" alt="Soap pump assembly" height="320"> | <img src="./06-soap-dispenser/exploded-view.jpg" alt="Exploded view of the nine parts" height="320"> |
+
+**Drawings:** [housing](./06-soap-dispenser/drawings/housing.png) | [cover](./06-soap-dispenser/drawings/cover.png) | [assembly and parts list](./06-soap-dispenser/drawings/assembly-section.png)
