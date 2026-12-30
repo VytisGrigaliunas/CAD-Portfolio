@@ -60,4 +60,4 @@ Click a preview to play the full video (about 1 minute each).
 
 ## Contact
 * **LinkedIn:** www.linkedin.com/in/vytis-grigaliunas-nicolas
-* **Email:** vytisgniciolas@gmail.com
+* **Email:** vytisgnicolas@gmail.com
