@@ -41,11 +41,11 @@ Detailed 3D mechanical modeling, sectional assembly views, and Bill of Materials
 ### 06. CNC Milling CAM Simulation (`Autodesk Fusion`)
 CAM programming of two milled parts, a cell phone plate and its stand: stock and setup definition, 2.5-axis and 3-axis toolpaths, and machining simulation. Completed as part of Autodesk's Fusion CAM training (certificate issued November 2026), using the CAD models supplied with the course.
 
-Click a preview to open the full video (about 1 minute each).
+Click a preview to play the full video (about 1 minute each).
 
 | Cell Phone Plate | Cell Phone Stand |
 | :---: | :---: |
-| [![Cell phone plate CAM simulation](./CAM/cell-phone-plate-preview.gif)](./CAM/cell-phone-plate-cam.mp4) | [![Cell phone stand CAM simulation](./CAM/cell-phone-stand-preview.gif)](./CAM/cell-phone-stand-cam.mp4) |
+| [![Cell phone plate CAM simulation](./CAM/cell-phone-plate-preview.gif)](https://cdn.jsdelivr.net/gh/VytisGrigaliunas/CAD-Portfolio@main/CAM/cell-phone-plate-cam.mp4) | [![Cell phone stand CAM simulation](./CAM/cell-phone-stand-preview.gif)](https://cdn.jsdelivr.net/gh/VytisGrigaliunas/CAD-Portfolio@main/CAM/cell-phone-stand-cam.mp4) |
 | Facing, pocketing, drilling, M5 tapping, outer contour with holding tabs, edge chamfering | Roughing, flat finishing, 3D surface finishing, outer contour with holding tabs |
 
 ---
