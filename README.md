@@ -16,6 +16,7 @@ This repository showcases a selection of my mechanical design, 3D parametric mod
 | **03** | **Bridge Structural Optimization & Stress Analysis** | Abaqus FEA | Von Mises Stress Optimization |
 | **04** | **Tubular Spaceframe Chassis FEA Study** | Abaqus FEA | Stress & Deflection Evaluation |
 | **05** | **Soap Dispenser Pump Mechanism** | Solid Edge | 3D CAD Modeling & BOM Drafting |
+| **06** | **CNC Milling CAM Simulation (2 Parts)** | Autodesk Fusion | CAM Toolpaths & Machining Simulation |
 
 ---
 
@@ -37,11 +38,22 @@ Finite element structural evaluation of a tubular spaceframe chassis under point
 ### 05. Soap Dispenser Pump Mechanism & Assembly (`Solid Edge`)
 Detailed 3D mechanical modeling, sectional assembly views, and Bill of Materials (BOM) drafting for a fluid soap dispenser pump mechanism.
 
+### 06. CNC Milling CAM Simulation (`Autodesk Fusion`)
+CAM programming of two milled parts, a cell phone plate and its stand: stock and setup definition, 2.5-axis and 3-axis toolpaths, and machining simulation. Completed as part of Autodesk's Fusion CAM training (certificate issued November 2026), using the CAD models supplied with the course.
+
+Click a preview to open the full video (about 1 minute each).
+
+| Cell Phone Plate | Cell Phone Stand |
+| :---: | :---: |
+| [![Cell phone plate CAM simulation](./CAM/cell-phone-plate-preview.gif)](./CAM/cell-phone-plate-cam.mp4) | [![Cell phone stand CAM simulation](./CAM/cell-phone-stand-preview.gif)](./CAM/cell-phone-stand-cam.mp4) |
+| Facing, pocketing, drilling, M5 tapping, outer contour with holding tabs, edge chamfering | Roughing, flat finishing, 3D surface finishing, outer contour with holding tabs |
+
 ---
 
 ## Core Tools & Skills
 * **CAD Software:** SolidWorks, Solid Edge
 * **Simulation & FEA:** Abaqus FEA (Static Structural, Von Mises Stress, Displacement & Deflection)
+* **CAM:** Autodesk Fusion (2D & 3D Milling Toolpaths, Machining Simulation)
 * **Engineering Documentation:** Technical 2D Drafting, GD&T / Tolerancing, Assembly & BOM Generation
 
 ---
